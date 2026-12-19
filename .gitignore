@@ -1,0 +1,23 @@
+# Defense in depth; publication must use a separately reviewed explicit allowlist.
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+.env
+.env.*
+data/
+shiny_app/data/
+models/
+reports/
+outputs/
+rsconnect/
+*.rds
+*.RDS
+*.rda
+*.RData
+*.log
+*.pem
+*.key
+*.csv
+*.json
